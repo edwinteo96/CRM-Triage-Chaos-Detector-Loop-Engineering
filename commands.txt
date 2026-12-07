@@ -1,0 +1,3 @@
+docker compose up -d ollama
+
+docker compose up -d --build chaos-detector
